@@ -1,0 +1,73 @@
+# Requests system configuration
+### This system pick maps from your [twitch](https://twitch.tv) chat and send in your pm.
+
+## Getting started
+1. [Link your twitch account](https://osu.ppy.sh/oauth/authorize?response_type=code&redirect_uri=https://sebola-twitch-authorization.herokuapp.com/osu&client_id=14230)
+2. Try it! Send a map in your chat.
+
+# Commands
+This system is configurable!
+
+## !requests setmessage
+This will change the message that will sent in your dm
+
+#### Syntax
+!requests setmessage `<new message>`
+
+#### Avaliable placeholders
+`{username}`: Requester username  
+`{beatmap}`: Requested beatmap info  
+`{separator}`: Default text separator character ("`|`")  
+`{mode}`: Beatmap playmode (null if is std)
+
+## !requests setconfirm
+Set request confirmation message
+
+#### Syntax
+!requests setconfirm `<message>`
+
+#### Avaliable placeholders
+`{beatmap}`: Beatmap info (without pp)  
+`{username}`: Requester username  
+`{separator}`: Default text separator character ("`|`")  
+
+## !requests pause
+Pause requests system, this will cancel all requests send after this command run
+
+#### Syntax
+!requests pause
+
+#### Avaliable placeholders
+nothing
+
+## !requests resume
+Resume requests system paused by `!requests pause`
+
+#### Syntax
+!requests resume
+
+#### Avaliable placeholders
+nothing
+
+## !requests setmodes
+Set the playmodes to pick maps
+
+#### Syntax
+!requests setmodes `<playmodes>`
+
+#### Playmodes
+`osu`, `taiko`, `fruits` (catch), `mania`
+
+## !requests setstatus
+Set beatmap status to pick
+
+#### Syntax
+!requests setstatus `<status>`
+
+#### Status
+`ranked`
+`wip`
+`graveyard`
+`pending`
+`loved`
+`qualified`
