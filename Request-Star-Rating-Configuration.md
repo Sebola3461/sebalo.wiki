@@ -1,5 +1,5 @@
 # Requests system extra configuration
-### This system pick maps from your [twitch](https://twitch.tv) chat and send in your pm.
+### Extra configuration for [this system](https://github.com/Sebola3461/sebalo/wiki/Requests-Configuration)
 
 # Commands
 
