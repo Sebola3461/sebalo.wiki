@@ -89,3 +89,5 @@ Set beatmap status to pick
 `pending`
 `loved`
 `qualified`
+
+## [More configuration](https://github.com/Sebola3461/sebalo/wiki/Request-Star-Rating-Configuration)
