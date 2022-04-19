@@ -31,6 +31,24 @@ Set request confirmation message
 `{username}`: Requester username  
 `{separator}`: Default text separator character ("`|`")  
 
+## !requests modemsg
+Set beatmap mode error message
+
+#### Syntax
+!requests modemsg `<message>`
+
+#### Avaliable placeholders
+`{beatmap_status}`: Allowed beatmap status list  
+
+## !requests statusmsg
+Set beatmap status error message
+
+#### Syntax
+!requests statusmsg `<message>`
+
+#### Avaliable placeholders
+`{modes}`: Allowed beatmap modes list  
+
 ## !requests pause
 Pause requests system, this will cancel all requests send after this command run
 
