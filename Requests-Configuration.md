@@ -8,6 +8,26 @@
 # Commands
 This system is configurable!
 
+## !requests pause
+### **This can be executed in the client chat!**
+Pause requests system, this will cancel all requests send after this command run
+
+#### Syntax
+!requests pause
+
+#### Avaliable placeholders
+nothing
+
+## !requests resume
+### **This can be executed in the client chat!**
+Resume requests system paused by `!requests pause`
+
+#### Syntax
+!requests resume
+
+#### Avaliable placeholders
+nothing
+
 ## !requests setmessage
 This will change the message that will sent in your dm
 
@@ -48,24 +68,6 @@ Set beatmap status error message
 
 #### Avaliable placeholders
 `{modes}`: Allowed beatmap modes list  
-
-## !requests pause
-Pause requests system, this will cancel all requests send after this command run
-
-#### Syntax
-!requests pause
-
-#### Avaliable placeholders
-nothing
-
-## !requests resume
-Resume requests system paused by `!requests pause`
-
-#### Syntax
-!requests resume
-
-#### Avaliable placeholders
-nothing
 
 ## !requests setmodes
 Set the playmodes to pick maps
