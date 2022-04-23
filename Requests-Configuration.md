@@ -36,7 +36,12 @@ This will change the message that will sent in your dm
 
 #### Avaliable placeholders
 `{username}`: Requester username  
-`{beatmap}`: Requested beatmap info  
+`{beatmap_url}`: Requested beatmap url  
+`{attributes}`: Beatmap difficulty attributes  
+`{pp100}`: PP for fc (Same thing as 1mi score in mania)  
+`{pp99}`: PP for 98% (Same thing as 900k score in mania)  
+`{pp98}`: PP for 98% (Same thing as 800k score in mania)  
+`{pp95}`: PP for 95% (Same thing as 700k score in mania)  
 `{separator}`: Default text separator character ("`|`")  
 `{mode}`: Beatmap playmode (null if is std)
 
