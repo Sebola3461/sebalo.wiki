@@ -2,7 +2,7 @@
 ### This system pick maps from your [twitch](https://twitch.tv) chat and send in your pm.
 
 ## Getting started
-1. [Link your twitch account](https://osu.ppy.sh/oauth/authorize?response_type=code&redirect_uri=https://sebola-twitch-authorization.herokuapp.com/osu&client_id=14230)
+1. Send `!twitch link` [here](https://osu.ppy.sh/community/chat?sendto=15821708)
 2. Try it! Send a map in your chat.
 
 # Commands
