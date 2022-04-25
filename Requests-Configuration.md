@@ -37,6 +37,8 @@ This will change the message that will sent in your dm
 #### Avaliable placeholders
 `{username}`: Requester username  
 `{beatmap_url}`: Requested beatmap url  
+`{stars}`: Requested beatmap star rating (calculated with mods too)  
+`{mods}`: Requested mods (null if nomod)  
 `{attributes}`: Beatmap difficulty attributes  
 `{pp100}`: PP for fc (Same thing as 1mi score in mania)  
 `{pp99.5}`: PP for 99.5% (Same thing as 950k score in mania) 
