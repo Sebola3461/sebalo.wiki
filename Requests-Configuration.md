@@ -41,7 +41,7 @@ This will change the message that will sent in your dm
 `{mods}`: Requested mods (null if nomod)  
 `{attributes}`: Beatmap difficulty attributes  
 `{pp100}`: PP for fc (Same thing as 1mi score in mania)  
-`{pp99.5}`: PP for 99.5% (Same thing as 950k score in mania) 
+`{pp99.5}`: PP for 99.5% (Same thing as 950k score in mania)  
 `{pp99}`: PP for 99% (Same thing as 900k score in mania)  
 `{pp98}`: PP for 98% (Same thing as 800k score in mania)  
 `{pp95}`: PP for 95% (Same thing as 700k score in mania)  
