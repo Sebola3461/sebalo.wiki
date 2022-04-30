@@ -3,3 +3,4 @@
 2. Try it! Send a map in your chat.
 
 ## [How to configure requests system](https://github.com/Sebola3461/sebalo/wiki/Requests-Configuration)
+## [How to set max and min request star rating](https://github.com/Sebola3461/sebalo/wiki/Request-Star-Rating-Configuration)
