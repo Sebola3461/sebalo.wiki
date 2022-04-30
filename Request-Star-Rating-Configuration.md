@@ -3,7 +3,7 @@
 
 # Commands
 
-## !requests setmessage
+## !stars setmessage
 Change the error message send if the star if the beatmap isn't in the star rating range
 
 #### Syntax
