@@ -9,4 +9,5 @@ Try to give mod permissions to the bot, this can happens if your chat is in uniq
 
 ### [How to configure requests system](https://github.com/Sebola3461/sebalo/wiki/Requests-Configuration)
 ### [How to set max and min request star rating](https://github.com/Sebola3461/sebalo/wiki/Request-Star-Rating-Configuration)
+### [How to use and configure levels](https://github.com/Sebola3461/sebalo/wiki/Level-System)
 ### [How to enable !np](https://github.com/Sebola3461/sebalo-np/wiki)
