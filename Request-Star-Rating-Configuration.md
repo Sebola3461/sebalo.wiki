@@ -30,4 +30,3 @@ Set the max star rating range to allow
 #### Avaliable placeholders
 `{sr_min}`: Configured value for minimum star rating  
 `{sr_max}`: Configured value for max star rating  
-`{separator}`: Default text separator character ("`|`")
