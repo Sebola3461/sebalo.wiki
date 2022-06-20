@@ -1,5 +1,5 @@
 ## Getting started
-1. Send `!twitch link` [here](https://osu.ppy.sh/community/chat?sendto=15821708) (Use the client)
+1. Send `!twitch link` [here](https://osu.ppy.sh/community/chat?sendto=15821708) (If you get some error, try ingame)
 2. Try it! Send a map in your chat.
 
 ## The bot doesn't reply to my commands
