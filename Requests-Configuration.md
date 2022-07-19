@@ -52,6 +52,10 @@ This will change the message that will sent in your dm
 Default Message:  
 ```js
 {username} || {mode} {beatmap_url} ({stars}★{mods}) [🎵 {bpm}] | {attributes} | {pp100} • {pp99} • {pp98} • {pp95}
+```  
+Default message preview:
+```js
+Sebola || [Camellia feat. Nanahira - Touryouka [Ascension]](https://osu.ppy.sh/b/2138577) (8.59★ +HR) | OD: 10.0 AR: 10.0 Aim: 4.51 Stamina: 3.66 | 100%: 913pp • 99.5%: 876pp • 99%: 845pp • 98%: 797pp • 95%: 716pp
 ```
 
 ## !requests setconfirm
