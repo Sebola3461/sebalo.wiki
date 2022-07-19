@@ -39,6 +39,7 @@ This will change the message that will sent in your dm
 `{beatmap_url}`: Requested beatmap url  
 `{stars}`: Requested beatmap star rating (calculated with mods too)  
 `{mods}`: Requested mods (null if nomod)  
+`{bpm}`: Beatmap BPM (`XXbpm - XXbpm` for variable bpm | `XXbpm` for constant bpm)  
 `{attributes}`: Beatmap difficulty attributes  
 `{pp100}`: PP for fc (Same thing as 1mi score in mania)  
 `{pp99.5}`: PP for 99.5% (Same thing as 950k score in mania)  
@@ -47,6 +48,11 @@ This will change the message that will sent in your dm
 `{pp95}`: PP for 95% (Same thing as 700k score in mania)  
 `{separator}`: Default text separator character ("`|`")  
 `{mode}`: Beatmap playmode (null if is std)
+
+Default Message:  
+```js
+{username} || {mode} {beatmap_url} ({stars}★{mods}) [🎵 {bpm}] | {attributes} | {pp100} • {pp99} • {pp98} • {pp95}
+```
 
 ## !requests setconfirm
 Set request confirmation message
