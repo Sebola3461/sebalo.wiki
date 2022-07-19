@@ -55,7 +55,7 @@ Default Message:
 ```  
 Default message preview:
 ```js
-Sebola || Camellia feat. Nanahira - Touryouka [Ascension] (8.59★ +HR) | OD: 10.0 AR: 10.0 Aim: 4.51 Stamina: 3.66 | 100%: 913pp • 99.5%: 876pp • 99%: 845pp • 98%: 797pp • 95%: 716pp
+Sebola || Camellia feat. Nanahira - Touryouka [Ascension] (8.59★ +HR) [🎵 256BPM] | OD: 10.0 AR: 10.0 Aim: 4.51 Stamina: 3.66 | 100%: 913pp • 99.5%: 876pp • 99%: 845pp • 98%: 797pp • 95%: 716pp
 ```
 
 ## !requests setconfirm
